@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZEUS AI - Startup Homepage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #1f2937;
+      background: url("https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80") 
+        no-repeat center center fixed;
+      background-size: cover;
+    }
+    header {
+      background: rgba(79, 70, 229, 0.9);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      font-weight: bold;
+    }
+    marquee {
+      background: #4338ca;
+      color: #fff;
+      padding: 10px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    main {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    .gen-ai-section {
+      padding: 30px;
+      margin: 20px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      color: white;
+    }
+    .gen-ai-apps-section {
+      background: linear-gradient(135deg, #000000, #1e40af);
+    }
+    .gen-ai-webdev-section {
+      background: linear-gradient(135deg, #ffffff, #1e40af);
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    label {
+      font-size: 18px;
+      font-weight: bold;
+      display: block;
+      margin: 20px 0 10px 0;
+      color: #111;
+    }
+    select {
+      padding: 12px 16px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    #exploreSection {
+      margin-top: 20px;
+    }
+    #selectedProduct {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    button {
+      background-color: #4f46e5;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #4338ca;
+    }
+    footer {
+      background: rgba(79, 70, 229, 0.9);
+      color: white;
+      padding: 16px;
+      text-align: center;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>ZEUS AI</h1>
+  </header>
+
+  <!-- Marquee Tagline -->
+  <marquee behavior="scroll" direction="left">Empowering the Future with Generative AI</marquee>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Section 1 -->
+    <div class="gen-ai-section gen-ai-apps-section">
+      <h2>Gen AI Applications</h2>
+      <p>Innovative solutions powered by next-gen AI models.</p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="gen-ai-section gen-ai-webdev-section">
+      <h2>Gen AI Web Development</h2>
+      <p>Transforming ideas into interactive AI-driven web experiences.</p>
+    </div>
+
+    <!-- Dropdown -->
+    <div class="gen-ai-section" style="background: rgba(255, 255, 255, 0.9); color: #111;">
+      <label for="products">Please Explore Our Products</label>
+      <select id="products">
+        <option value="">-- Select a Product --</option>
+        <option value="Product 1">Product 1</option>
+        <option value="Product 2">Product 2</option>
+        <option value="Product 3">Product 3</option>
+        <option value="Product 4">Product 4</option>
+        <option value="Product 5">Product 5</option>
+        <option value="Product 6">Product 6</option>
+        <option value="Product 7">Product 7</option>
+      </select>
+
+      <!-- Selected Product + Explore Button -->
+      <div id="exploreSection" style="display: none;">
+        <p id="selectedProduct"></p>
+        <button>Explore</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ZEUS AI. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    const dropdown = document.getElementById("products");
+    const exploreSection = document.getElementById("exploreSection");
+    const selectedProduct = document.getElementById("selectedProduct");
+
+    dropdown.addEventListener("change", () => {
+      const value = dropdown.value;
+      if (value) {
+        selectedProduct.textContent = "You selected: " + value;
+        exploreSection.style.display = "block";
+      } else {
+        exploreSection.style.display = "none";
+      }
+    });
+  </script>
+
+</body>
+</html>
